@@ -1,4 +1,3 @@
-
 ### Abut Entry
 After finishing the main entry procedure, it’s possible to get your working Mac with Vance, who will help you complete the accounts and system basic settings.  
 
@@ -98,6 +97,7 @@ Note: Please ask for administration (sudo) permission before you start configure
   * h-my-zsh
 
       https://github.com/robbyrussell/oh-my-zsh
+      
       ~/.zshrc (aliases themes & etc.)
 
  5. Browser 
@@ -113,7 +113,7 @@ Note: Please ask for administration (sudo) permission before you start configure
       Download and install from its official website on Google 
 
   * hubflow
-  
+
       https://datasift.github.io/gitflow/TheHubFlowTools.html
 
 #### Revision Control
@@ -123,6 +123,7 @@ Note: Please ask for administration (sudo) permission before you start configure
  - github:Register an account
     
  - Slack, apply for using Permission for Slack
+
 Format: Apply for get github/btcc-core-platform @MJ
 
 #### Appendix.
