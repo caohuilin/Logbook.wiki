@@ -10,4 +10,4 @@
 4. Engineer develops in the repository that he or she selected previously.
 
 ## Chart
-![workflow chart](https://docs.google.com/document/d/1OIfGEahUi3igAOsMixxfIH7JI6vRLKd5bvuqaNG8ArY/pub)
+![chart](https://docs.google.com/document/d/1OIfGEahUi3igAOsMixxfIH7JI6vRLKd5bvuqaNG8ArY/pub)
