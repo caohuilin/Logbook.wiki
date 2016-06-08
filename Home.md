@@ -10,13 +10,4 @@
 4. Engineer develops in the repository that he or she selected previously.
 
 ## Chart
-```flow
-st=>start: Start
-op1=>operation: Propose a new business Issue.
-op2=>operation: Select a right repository.
-op3=>operation: Propose a new engineering Issue.
-op4=>operation: Develop in selected repository.
-e=>end
-
-st->op1->op2->op3->op4->e
-```
+<https://docs.google.com/document/d/1OIfGEahUi3igAOsMixxfIH7JI6vRLKd5bvuqaNG8ArY/edit?usp=sharing>
